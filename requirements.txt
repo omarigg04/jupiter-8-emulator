@@ -1,0 +1,27 @@
+# Jupiter-8 Synthesizer Emulator - Python Dependencies
+
+# Core audio processing
+numpy>=1.21.0
+sounddevice>=0.4.4
+scipy>=1.7.0
+
+# MIDI support
+mido>=1.2.10
+python-rtmidi>=1.4.9
+
+# Audio backend alternatives
+# pyaudio>=0.2.11  # Alternative to sounddevice
+# jack-client>=0.5.4  # JACK audio connection kit
+
+# System and utilities
+psutil>=5.8.0  # System monitoring
+pyserial>=3.5  # Arduino communication
+
+# Optional: GUI support (uncomment if needed)
+# tkinter  # Usually included with Python
+# pygame>=2.1.0  # Alternative GUI/audio framework
+
+# Development and testing (optional)
+# pytest>=6.2.0
+# black>=21.0.0
+# flake8>=3.9.0
